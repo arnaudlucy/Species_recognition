@@ -32,7 +32,7 @@ Species_recognition/
 ├── LICENSE                          ← CC BY 4.0
 ├── environment.yml                  ← Conda environment (pinned versions)
 ├── split_manifests/                 ← Image-level classification partition list
-├── Classifiers/
+├── classifiers/
 │   ├── species_level.pt             ← Validated 107-class checkpoint
 │   ├── family_level.pt              ← 39-class checkpoint
 │   └── provenance/                  ← Arguments, epoch results and checkpoint metadata
@@ -116,14 +116,14 @@ The current classification manifest contains 107 species-labelled classes and 39
 
 ## Model Performance (YOLO11-large)
 
-Download the [species checkpoint](https://github.com/arnaudlucy/Species_recognition/raw/refs/heads/main/Classifiers/species_level.pt) or the [family checkpoint](https://github.com/arnaudlucy/Species_recognition/raw/refs/heads/main/Classifiers/family_level.pt). The species values were recalculated on the frozen validation partition. The family values are recorded in the checkpoint. Both are validation metrics.
+Download the [species checkpoint](https://github.com/arnaudlucy/Species_recognition/raw/refs/heads/main/classifiers/species_level.pt) or the [family checkpoint](https://github.com/arnaudlucy/Species_recognition/raw/refs/heads/main/classifiers/family_level.pt). The species values were recalculated on the frozen validation partition. The family values are recorded in the checkpoint. Both are validation metrics.
 
 | Level | Output classes | Top-1 accuracy | Top-5 accuracy |
 |------|---:|---:|---:|
 | Species | 107 | 78.075% | 94.118% |
 | Family | 39 | 89.346% | 97.337% |
 
-Training arguments, epoch results, extracted checkpoint metadata, per-image validation predictions and SHA-256 checksums are documented in [`Classifiers/README.md`](Classifiers/README.md). The exact 107-class species split contains 1,595 training images and 374 validation images, with no byte-identical file crossing the split.
+Training arguments, epoch results, extracted checkpoint metadata, per-image validation predictions and SHA-256 checksums are documented in [`classifiers/README.md`](classifiers/README.md). The exact 107-class species split contains 1,595 training images and 374 validation images, with no byte-identical file crossing the split.
 
 ---
 

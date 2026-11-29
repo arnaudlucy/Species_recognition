@@ -27,7 +27,7 @@ from ultralytics import YOLO
 # =============================================================================
 # CONFIGURATION — edit only this block
 # =============================================================================
-BASE_MODEL_PATH = os.path.join('Classifiers', 'yolo11l-seg.pt')
+BASE_MODEL_PATH = os.path.join('classifiers', 'yolo11l-seg.pt')
 OUTPUT_DIR      = os.path.join('data', 'segmentation', 'k_cross')
 K_FOLDS         = 15
 EPOCHS          = 100
